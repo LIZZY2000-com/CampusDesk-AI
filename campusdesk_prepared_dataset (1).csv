@@ -1,0 +1,121 @@
+request_id,text,language,intent,family_id,clean_text,intent_label
+REQ001,What is the closing date for the bursary?,english,deadlines,DL001,what is the closing date for the bursary?,0
+REQ002,When be the closing date for the bursary?,pidgin,deadlines,DL001,when be the closing date for the bursary?,0
+REQ003,When does the bursary application close?,english,deadlines,DL002,when does the bursary application close?,0
+REQ004,When dem go close the bursary application?,pidgin,deadlines,DL002,when dem go close the bursary application?,0
+REQ005,What is the revised application deadline?,english,deadlines,DL003,what is the revised application deadline?,0
+REQ006,Wetin be the new deadline for application?,pidgin,deadlines,DL003,wetin be the new deadline for application?,0
+REQ007,Has the original deadline changed?,english,deadlines,DL004,has the original deadline changed?,0
+REQ008,Dem don change the old deadline?,pidgin,deadlines,DL004,dem don change the old deadline?,0
+REQ009,When should I submit my application?,english,deadlines,DL005,when should i submit my application?,0
+REQ010,When I suppose submit my application?,pidgin,deadlines,DL005,when i suppose submit my application?,0
+REQ011,What date was announced as the new deadline?,english,deadlines,DL006,what date was announced as the new deadline?,0
+REQ012,Which date dem announce as the new deadline?,pidgin,deadlines,DL006,which date dem announce as the new deadline?,0
+REQ013,Is the application still open until December 12?,english,deadlines,DL007,is the application still open until december 12?,0
+REQ014,Application still dey open reach December 12?,pidgin,deadlines,DL007,application still dey open reach december 12?,0
+REQ015,What is the latest closing date?,english,deadlines,DL008,what is the latest closing date?,0
+REQ016,Wetin be the latest closing date?,pidgin,deadlines,DL008,wetin be the latest closing date?,0
+REQ017,Does the amendment replace the previous deadline?,english,deadlines,DL009,does the amendment replace the previous deadline?,0
+REQ018,The new announcement don replace the old deadline?,pidgin,deadlines,DL009,the new announcement don replace the old deadline?,0
+REQ019,When was the deadline amendment issued?,english,deadlines,DL010,when was the deadline amendment issued?,0
+REQ020,When dem issue the deadline amendment?,pidgin,deadlines,DL010,when dem issue the deadline amendment?,0
+REQ021,What was the original closing date?,english,deadlines,DL011,what was the original closing date?,0
+REQ022,Wetin be the original closing date?,pidgin,deadlines,DL011,wetin be the original closing date?,0
+REQ023,How many days were added to the application period?,english,deadlines,DL012,how many days were added to the application period?,0
+REQ024,How many extra days dem add to the application period?,pidgin,deadlines,DL012,how many extra days dem add to the application period?,0
+REQ025,Can I submit my application after December 12?,english,deadlines,DL013,can i submit my application after december 12?,0
+REQ026,I fit submit my application after December 12?,pidgin,deadlines,DL013,i fit submit my application after december 12?,0
+REQ027,Which deadline should applicants follow?,english,deadlines,DL014,which deadline should applicants follow?,0
+REQ028,Which deadline applicants suppose follow?,pidgin,deadlines,DL014,which deadline applicants suppose follow?,0
+REQ029,When did the bursary application period begin?,english,deadlines,DL015,when did the bursary application period begin?,0
+REQ030,When the bursary application start?,pidgin,deadlines,DL015,when the bursary application start?,0
+REQ031,Who is eligible to apply for the bursary?,english,eligibility,EL001,who is eligible to apply for the bursary?,1
+REQ032,Who fit apply for this bursary?,pidgin,eligibility,EL001,who fit apply for this bursary?,1
+REQ033,Can a 200-level student apply?,english,eligibility,EL002,can a 200-level student apply?,1
+REQ034,200-level student fit apply?,pidgin,eligibility,EL002,200-level student fit apply?,1
+REQ035,Can a 300-level student apply?,english,eligibility,EL003,can a 300-level student apply?,1
+REQ036,300-level student fit apply?,pidgin,eligibility,EL003,300-level student fit apply?,1
+REQ037,Are 100-level students eligible?,english,eligibility,EL004,are 100-level students eligible?,1
+REQ038,100-level students fit apply?,pidgin,eligibility,EL004,100-level students fit apply?,1
+REQ039,Are 400-level students eligible?,english,eligibility,EL005,are 400-level students eligible?,1
+REQ040,400-level students fit apply?,pidgin,eligibility,EL005,400-level students fit apply?,1
+REQ041,Must applicants be registered students?,english,eligibility,EL006,must applicants be registered students?,1
+REQ042,Applicants must be registered students?,pidgin,eligibility,EL006,applicants must be registered students?,1
+REQ043,Which academic levels can apply?,english,eligibility,EL007,which academic levels can apply?,1
+REQ044,Which levels fit apply?,pidgin,eligibility,EL007,which levels fit apply?,1
+REQ045,Do applicants need a valid student ID?,english,eligibility,EL008,do applicants need a valid student id?,1
+REQ046,Applicants need valid student ID?,pidgin,eligibility,EL008,applicants need valid student id?,1
+REQ047,Can an unregistered student apply?,english,eligibility,EL009,can an unregistered student apply?,1
+REQ048,Person wey no register fit apply?,pidgin,eligibility,EL009,person wey no register fit apply?,1
+REQ049,What academic session does the eligibility notice cover?,english,eligibility,EL010,what academic session does the eligibility notice cover?,1
+REQ050,Which academic session the eligibility notice cover?,pidgin,eligibility,EL010,which academic session the eligibility notice cover?,1
+REQ051,Must applicants provide accurate information?,english,eligibility,EL011,must applicants provide accurate information?,1
+REQ052,Applicants must provide correct information?,pidgin,eligibility,EL011,applicants must provide correct information?,1
+REQ053,What happens if an applicant provides false information?,english,eligibility,EL012,what happens if an applicant provides false information?,1
+REQ054,Wetin go happen if person provide wrong information?,pidgin,eligibility,EL012,wetin go happen if person provide wrong information?,1
+REQ055,Are all undergraduate students eligible?,english,eligibility,EL013,are all undergraduate students eligible?,1
+REQ056,All undergraduate students fit apply?,pidgin,eligibility,EL013,all undergraduate students fit apply?,1
+REQ057,What are the basic eligibility requirements?,english,eligibility,EL014,what are the basic eligibility requirements?,1
+REQ058,Wetin be the basic requirements to qualify?,pidgin,eligibility,EL014,wetin be the basic requirements to qualify?,1
+REQ059,Do applicants need to meet all eligibility conditions?,english,eligibility,EL015,do applicants need to meet all eligibility conditions?,1
+REQ060,Applicants must meet all the requirements?,pidgin,eligibility,EL015,applicants must meet all the requirements?,1
+REQ061,Which documents are required for the application?,english,required_documents,RD001,which documents are required for the application?,3
+REQ062,Which documents I need for the application?,pidgin,required_documents,RD001,which documents i need for the application?,3
+REQ063,Do I need my student ID card?,english,required_documents,RD002,do i need my student id card?,3
+REQ064,I need my student ID card?,pidgin,required_documents,RD002,i need my student id card?,3
+REQ065,Is a passport photograph required?,english,required_documents,RD003,is a passport photograph required?,3
+REQ066,Dem need passport photograph?,pidgin,required_documents,RD003,dem need passport photograph?,3
+REQ067,Do I need my school fee receipt?,english,required_documents,RD004,do i need my school fee receipt?,3
+REQ068,I need my school fee receipt?,pidgin,required_documents,RD004,i need my school fee receipt?,3
+REQ069,Is a departmental confirmation letter required?,english,required_documents,RD005,is a departmental confirmation letter required?,3
+REQ070,Departmental confirmation letter dey among the documents?,pidgin,required_documents,RD005,departmental confirmation letter dey among the documents?,3
+REQ071,Must I complete the OSSB application form?,english,required_documents,RD006,must i complete the ossb application form?,3
+REQ072,I must fill the OSSB application form?,pidgin,required_documents,RD006,i must fill the ossb application form?,3
+REQ073,How many documents must I upload?,english,required_documents,RD007,how many documents must i upload?,3
+REQ074,How many documents I suppose upload?,pidgin,required_documents,RD007,how many documents i suppose upload?,3
+REQ075,Which file formats are accepted?,english,required_documents,RD008,which file formats are accepted?,3
+REQ076,Which file formats dem dey accept?,pidgin,required_documents,RD008,which file formats dem dey accept?,3
+REQ077,Can I upload a JPEG document?,english,required_documents,RD009,can i upload a jpeg document?,3
+REQ078,I fit upload JPEG file?,pidgin,required_documents,RD009,i fit upload jpeg file?,3
+REQ079,Can I upload PDF documents?,english,required_documents,RD010,can i upload pdf documents?,3
+REQ080,I fit upload PDF documents?,pidgin,required_documents,RD010,i fit upload pdf documents?,3
+REQ081,Should my documents be readable?,english,required_documents,RD011,should my documents be readable?,3
+REQ082,My documents suppose clear well?,pidgin,required_documents,RD011,my documents suppose clear well?,3
+REQ083,Do I need a recent passport photograph?,english,required_documents,RD012,do i need a recent passport photograph?,3
+REQ084,I need recent passport photograph?,pidgin,required_documents,RD012,i need recent passport photograph?,3
+REQ085,What proof of school fee payment is required?,english,required_documents,RD013,what proof of school fee payment is required?,3
+REQ086,Which proof of school fee payment dem need?,pidgin,required_documents,RD013,which proof of school fee payment dem need?,3
+REQ087,Do I need to upload my departmental letter?,english,required_documents,RD014,do i need to upload my departmental letter?,3
+REQ088,I suppose upload my departmental letter?,pidgin,required_documents,RD014,i suppose upload my departmental letter?,3
+REQ089,What documents should I prepare before applying?,english,required_documents,RD015,what documents should i prepare before applying?,3
+REQ090,Which documents I suppose prepare before I apply?,pidgin,required_documents,RD015,which documents i suppose prepare before i apply?,3
+REQ091,How much is the application fee?,english,fees,FE001,how much is the application fee?,2
+REQ092,How much be the application fee?,pidgin,fees,FE001,how much be the application fee?,2
+REQ093,Is the application fee refundable?,english,fees,FE002,is the application fee refundable?,2
+REQ094,Dem dey refund the application fee?,pidgin,fees,FE002,dem dey refund the application fee?,2
+REQ095,How should I pay the application fee?,english,fees,FE003,how should i pay the application fee?,2
+REQ096,How I go pay the application fee?,pidgin,fees,FE003,how i go pay the application fee?,2
+REQ097,Can I pay electronically?,english,fees,FE004,can i pay electronically?,2
+REQ098,I fit pay online?,pidgin,fees,FE004,i fit pay online?,2
+REQ099,Where should I make the payment?,english,fees,FE005,where should i make the payment?,2
+REQ100,Where I suppose make the payment?,pidgin,fees,FE005,where i suppose make the payment?,2
+REQ101,When should I pay the application fee?,english,fees,FE006,when should i pay the application fee?,2
+REQ102,When I suppose pay the application fee?,pidgin,fees,FE006,when i suppose pay the application fee?,2
+REQ103,Do I need to save my payment receipt?,english,fees,FE007,do i need to save my payment receipt?,2
+REQ104,I need to save my payment receipt?,pidgin,fees,FE007,i need to save my payment receipt?,2
+REQ105,Should I upload proof of payment?,english,fees,FE008,should i upload proof of payment?,2
+REQ106,I suppose upload proof of payment?,pidgin,fees,FE008,i suppose upload proof of payment?,2
+REQ107,What should I do if my payment fails?,english,fees,FE009,what should i do if my payment fails?,2
+REQ108,Wetin I go do if my payment fail?,pidgin,fees,FE009,wetin i go do if my payment fail?,2
+REQ109,What if money is deducted but payment is not confirmed?,english,fees,FE010,what if money is deducted but payment is not confirmed?,2
+REQ110,Wetin if dem remove my money but payment no confirm?,pidgin,fees,FE010,wetin if dem remove my money but payment no confirm?,2
+REQ111,How can I avoid duplicate payments?,english,fees,FE011,how can i avoid duplicate payments?,2
+REQ112,How I fit avoid paying twice?,pidgin,fees,FE011,how i fit avoid paying twice?,2
+REQ113,Is the ten thousand naira fee compulsory?,english,fees,FE012,is the ten thousand naira fee compulsory?,2
+REQ114,The ten thousand naira payment compulsory?,pidgin,fees,FE012,the ten thousand naira payment compulsory?,2
+REQ115,Where can I find the online payment option?,english,fees,FE013,where can i find the online payment option?,2
+REQ116,Where I fit see the online payment option?,pidgin,fees,FE013,where i fit see the online payment option?,2
+REQ117,What should I do after making payment?,english,fees,FE014,what should i do after making payment?,2
+REQ118,Wetin I suppose do after I don pay?,pidgin,fees,FE014,wetin i suppose do after i don pay?,2
+REQ119,Who should I contact if payment is not confirmed?,english,fees,FE015,who should i contact if payment is not confirmed?,2
+REQ120,Who I go contact if payment no confirm?,pidgin,fees,FE015,who i go contact if payment no confirm?,2
