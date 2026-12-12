@@ -43,3 +43,5 @@ Whisper was explored for speech recognition. Voice input was experimentally test
 
 Important Notice
 This project uses fictional bursary information for academic demonstration purposes only. It does not represent an official Obafemi Awolowo University bursary programme or policy.
+
+https://huggingface.co/Olagold200/campusdesk-huggingface-model
